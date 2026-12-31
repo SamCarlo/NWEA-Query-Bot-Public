@@ -1,0 +1,12 @@
+__pycache__
+journal.md
+dataPrepLite.py
+DockerFile
+.devcontainer
+.dockerignore
+venv
+.DS_Store
+data/
+.env
+private.db
+tools_test.py
