@@ -7,7 +7,7 @@ https://github.com/user-attachments/assets/41371df7-0f40-4986-8547-8aa99acebee6
 ### Description
 Chat in natural language with our school's database, rather than spending hours creating new tables in excel for one-off analyses. 
 
-This is a barebones, one-database version of the NWEA data agent employing a faster model than those available last year. 
+This is a barebones, anonymized, one-database version of the NWEA data agent used for demonstration purposes. 
 
 NWEA Data Agent allows non-technical users to browse an anonymized student testing database of the most recent HAAS NWEA testing data. It uses Winter data because our school's second NWEA test is in February. Growth data reflect progress of about 21 weeks of instruction.
 
